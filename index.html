@@ -1,0 +1,60 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+      <tittle> Trabajo de calcular el promedio</tittle>
+       <string>
+         #caja-resultado {
+           border: 2px solid black;
+           padding: 15px;
+           width: 200px;
+           margin-top: 10px;
+           background-color: #e0f7ff;
+           fond-weigth: bold:
+         }
+       </string>
+  </head>
+  <body>
+  <h3>Parcial 1</h3>
+  <input type="number" id="t1" placeholder="Trabajos P1">
+  <input type="number" id="a1" placeholder="Asistencias P1">
+  <input type="number" id="e1" placeholder="Examen P1">
+
+  <h3>Parcial 2</h3>
+  <input type="number" id="t2" placeholder="Trabajos P2">
+  <input type="number" id="a2" placeholder="Asistencias P2">
+  <input type="number" id="e2" placeholder="Examen P2">
+
+  <h3>Parcial 3</h3>
+  <input type="number" id="t3" placeholder="Trabajos P3">
+  <input type="number" id="a3" placeholder="Asistencias P3">
+  <input type="number" id="e3" placeholder="Examen P3">
+
+  <button onclick="calcularPromedio()">Calcular Final</button>
+  <div id="caja-resultado">Aquí aparecera el promedio</div>
+
+  <script>
+  function calcularPromedio() {
+    
+    let p1 = (Number(document.getElementById("t1").value) * 0.40) + 
+             (Number(document.getElementById("a1").value) * 0.10) + 
+             (Number(document.getElementById("e1").value) * 0.50);
+
+    
+    let p2 = (Number(document.getElementById("t2").value) * 0.40) + 
+             (Number(document.getElementById("a2").value) * 0.10) + 
+             (Number(document.getElementById("e2").value) * 0.50);
+
+
+    let p3 = (Number(document.getElementById("t3").value) * 0.40) + 
+             (Number(document.getElementById("a3").value) * 0.10) + 
+             (Number(document.getElementById("e3").value) * 0.50);
+
+    
+    let final = (p1 + p2 + p3) / 3;
+
+    document.getElementById("caja-resultado").innerText = 
+      "Parcial 1: " + p1 + " | Parcial 2: " + p2 + " | Parcial 3: " + p3 + " | FINAL: " + final;
+  }
+</script>                     
+</body>
+</html>

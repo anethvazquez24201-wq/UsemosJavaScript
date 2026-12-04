@@ -1,0 +1,36 @@
+<html>
+<head>
+<meta charset ="UTF-8">
+    <title>Vamos a calcular:</title>
+    <style>
+      #caja-resultado {
+        border: 2px solid black;
+        padding: 15px;
+        width: 200px;
+        margin-top: 10px
+        background-color: #e0f7ff;
+        fond-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Esto es solo un intento arre</h3>
+
+    <input type="number" id="numero" placeholder="Escribe...">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="caja-resultado"> Aqui aparecera el resultado...</div>
+
+    <script>
+      function calcular() {
+
+        let valor = document.getElementById("numero").value;
+
+        let resultado = valor * 2;
+
+        document.getElementById("caja-resultado").innerText = "El resultado es:" + resultado;
+      }
+    </script>
+   </body>
+</html>
